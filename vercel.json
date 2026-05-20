@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://undangan-nikah-faisal-nisa-48661439953.asia-southeast1.run.app/$1"
+    }
+  ]
+}
